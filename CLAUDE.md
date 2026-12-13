@@ -82,4 +82,10 @@ Until both are resolved, treat this feature as unfinished: re-enabling the inclu
   3. Name a person responsible for each section (Newsletter, Activities, Photos, Videos, Krishnamurti) in `HANDOVER.md`; the Stale Content issue is only useful if someone acts on it.
   4. Finish the newsletter signup (EmailJS fix and bulk-send choice, see above).
   5. Copy the live Firestore rules into `FIRESTORE-RULES.md` (it has an empty slot for them; they can only be read from the Firebase console).
+  6. Comment moderator is a single mailbox (`comments-moderator-email` in `_config.yml`, also the EmailJS recipient, and the only account the Firestore rules let approve comments). If that mailbox is closed or its user leaves, comments pile up unapproved. Make it a shared school-owned mailbox. This needs three changes: the Firestore rules (owner, in the Firebase console; write the exact rule change out when asked), the EmailJS recipient, then the one line in `_config.yml`. The address is public in the repo because `approve.html` needs it; the rules are the real protection.
+- Not yet proven in real use (check when each first happens):
+  - The Monday 08:00 IST runs of the three weekly checks (first on 14 December 2026) and the `cc @sahyadri-techteam` email reaching the techteam inbox for a changed report (a manual comment on the Stale Content issue did arrive; a real report has not yet).
+  - The two new CMS buttons (stale content, broken images) on the Pages CMS Actions page.
+  - The yearly checklist workflow on 1 June 2027.
+  - The comment box with a signed-in account (labels, pressed state, spoken confirmation), and whether the four renamed posts (`freshers-eve-2025`, `friendships-day`, `editors-note`, `new-years-eve`) still show their old comments.
 - The maintenance bypass key in `_config.yml` is blank (disabled). If someone sets one, it is public; it only lets someone preview the site during maintenance.
