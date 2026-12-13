@@ -1,0 +1,38 @@
+name: Broken Images Check
+
+# Runs weekly (Wednesdays 07:23 UTC) and can be started by hand from the
+# Actions tab. Reads the Google Drive image IDs in the content files and asks
+# Google whether each one loads for an ordinary visitor (the usual failure is
+# a Drive file that is not shared "Anyone with the link can view"). Keeps one
+# GitHub Issue, "Broken Images", listing any that do not. It never blocks a
+# deploy and never changes the site. See check_drive_images.py.
+on:
+  schedule:
+    - cron: "23 7 * * 3"
+  workflow_dispatch:
+    inputs:
+      # Accepted so a Pages CMS button could start this too; blank is fine.
+      payload:
+        description: "Filled in by a Pages CMS button; leave blank when running from GitHub"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check-drive-images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+
+      - name: Check that every Drive image loads
+        run: |
+          pip install --quiet requests
+          python3 check_drive_images.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

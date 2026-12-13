@@ -269,6 +269,7 @@ exclude:
   - CLAUDE.md
   - cms-activity-log.md
   - check_content_metadata.rb
+  - check_drive_images.py
   - check_external_links.rb
   - check_links.rb
   - check_stale_content.py

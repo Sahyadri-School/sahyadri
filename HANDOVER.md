@@ -49,6 +49,7 @@ The CMS only covers *content*. Changes to how the site looks or works (CSS, HTML
 | **Update Commit Status** | Daily, scheduled for 18:30 UTC (midnight IST) | A list of recent builds and whether each went live, in the CMS sidebar |
 | **External Link Check** | Mondays, 06:00 UTC (11:30 IST) | Checks links to *other* websites. If it finds trouble it opens (or reopens) a GitHub issue called "External Link Check". When everything is clean it stays quiet, or closes the issue if one was open |
 | **Stale Content Check** | Mondays, 07:17 UTC (12:47 IST) | Opens a GitHub issue called "Stale Content" when a section (Newsletter, Activities, Photos, Videos, Krishnamurti) has had no new entry for longer than its limit (listed in `check_stale_content.py`). Only a reminder. It adds a comment only when the list of overdue sections changes; close the issue if a gap is expected (holidays). It closes itself once every section is current |
+| **Broken Images Check** | Wednesdays, 07:23 UTC (12:53 IST) | Checks that every Google Drive picture used on the site actually loads for an ordinary visitor. If some do not, it opens a GitHub issue called "Broken Images" listing which page and field, and why (usually the Drive file is not shared "Anyone with the link can view"). Closes itself once everything loads; close it by hand if a gap is intended |
 
 Notes:
 - The two daily pages can also be refreshed by hand with the buttons on the CMS **Actions** page, which is also where a run of the link check can be started.
@@ -67,6 +68,7 @@ Notes:
 | Pages CMS says you cannot edit or sees no repository | That person's GitHub account needs write access to the repository; also try signing out and in |
 | A browser warning about the certificate, or the whole site is down | `githubstatus.com`, then repo Settings → Pages (custom domain, HTTPS), then DNS with the domain administrator |
 | An "External Link Check" issue appears | See section 4: open the links in a browser before worrying |
+| A "Broken Images" issue appears | A picture shows as an empty box on the site. Open the file in Google Drive, Share, General access: "Anyone with the link" (Viewer); no redeploy needed. If the file was deleted, put the new file's ID in the entry in the CMS |
 | A "Stale Content" issue appears | A section has had no new entry for a while; add content in the CMS, or close the issue if the gap is expected |
 
 If you are stuck, do not guess-edit files. Ask the person who manages the repository.

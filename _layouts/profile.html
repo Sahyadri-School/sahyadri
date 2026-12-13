@@ -5,6 +5,7 @@
 # back-navigation to /profiles, and an "Articles by" list of every post/
 # activity crediting this profile (reverse lookup of the byline->profile
 # slug-matching logic used on posts.md/activities.md).
+# The page title is HTML-escaped where it is used as the avatar's alt text.
 # ==============================================================================
 # AUTHOR / MEMBER PROFILE LAYOUT TEMPLATE
 # ==============================================================================
@@ -47,12 +48,12 @@ layout: base
           {% assign profile_img_id_dark = page.profile-image | default: "1NXUNmtv7oEJs0gj_V8hyu4XNnp6AQhOn" %}
           <img
             src="https://lh3.googleusercontent.com/d/{{ profile_img_id_light }}?sz=400"
-            alt="{{ page.title }}"
+            alt="{{ page.title | escape }}"
             class="img-fluid rounded-circle profile-pic profile-pic-light"
           >
           <img
             src="https://lh3.googleusercontent.com/d/{{ profile_img_id_dark }}?sz=400"
-            alt="{{ page.title }}"
+            alt="{{ page.title | escape }}"
             class="img-fluid rounded-circle profile-pic profile-pic-dark"
           >
         </div>
