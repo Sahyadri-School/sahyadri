@@ -45,3 +45,5 @@ beautiful-jekyll-theme-*.gem # Built RubyGem archive packages generated locally
 *.swp           # Vim temporary swap files
 *.swo           # Vim temporary swap files
 
+__pycache__/
+*.pyc
