@@ -20,6 +20,8 @@ import os
 import re
 import sys
 
+NOTIFY = "\n\ncc @sahyadri-techteam"  # the tech team account; GitHub emails it on a mention
+
 ISSUE_TITLE = "Stale Content"
 MARKER = "<!-- stale-sections:"
 
@@ -99,14 +101,14 @@ def main():
         print("Nothing overdue.")
         if existing and existing["state"] == "open":
             requests.post(f"{api}/issues/{existing['number']}/comments", headers=headers,
-                          json={"body": "Every section has a recent entry now, closing."}).raise_for_status()
+                          json={"body": "Every section has a recent entry now, closing." + NOTIFY}).raise_for_status()
             requests.patch(f"{api}/issues/{existing['number']}", headers=headers,
                            json={"state": "closed"}).raise_for_status()
             print(f"Closed issue #{existing['number']}")
         return
 
     if existing is None:
-        created = requests.post(f"{api}/issues", headers=headers, json={"title": ISSUE_TITLE, "body": body})
+        created = requests.post(f"{api}/issues", headers=headers, json={"title": ISSUE_TITLE, "body": body + NOTIFY})
         created.raise_for_status()
         print(f"Created issue #{created.json()['number']}")
         return
@@ -118,10 +120,10 @@ def main():
         print(f"Issue #{existing['number']} was closed and the overdue sections are the same; leaving it.")
         return
     requests.patch(f"{api}/issues/{existing['number']}", headers=headers,
-                   json={"body": body, "state": "open"}).raise_for_status()
+                   json={"body": body + NOTIFY, "state": "open"}).raise_for_status()
     if changed:
         requests.post(f"{api}/issues/{existing['number']}/comments", headers=headers,
-                      json={"body": "Overdue sections now: " + ", ".join(stale_now) + "."}).raise_for_status()
+                      json={"body": "Overdue sections now: " + ", ".join(stale_now) + "." + NOTIFY}).raise_for_status()
         print(f"Updated and commented on issue #{existing['number']}")
     else:
         print(f"Refreshed issue #{existing['number']} (no change in overdue sections)")

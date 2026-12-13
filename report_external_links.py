@@ -22,6 +22,8 @@ import os
 import sys
 import requests
 
+NOTIFY = "\n\ncc @sahyadri-techteam"  # the tech team account; GitHub emails it on a mention
+
 ISSUE_TITLE = "External Link Check"
 REPO = os.environ["GITHUB_REPOSITORY"]  # "owner/repo", set automatically by Actions
 TOKEN = os.environ["GITHUB_TOKEN"]
@@ -40,13 +42,13 @@ def find_existing_issue():
 
 
 def create_issue(body):
-    resp = requests.post(f"{API}/issues", headers=HEADERS, json={"title": ISSUE_TITLE, "body": body})
+    resp = requests.post(f"{API}/issues", headers=HEADERS, json={"title": ISSUE_TITLE, "body": body + NOTIFY})
     resp.raise_for_status()
     return resp.json()
 
 
 def comment_on_issue(number, body):
-    resp = requests.post(f"{API}/issues/{number}/comments", headers=HEADERS, json={"body": body})
+    resp = requests.post(f"{API}/issues/{number}/comments", headers=HEADERS, json={"body": body + NOTIFY})
     resp.raise_for_status()
 
 
