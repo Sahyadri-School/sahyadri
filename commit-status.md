@@ -4,8 +4,62 @@ This page is generated automatically. Typing here does not save anything -- it i
 
 Shows whether each change in the last 30 days actually built and went live on the site -- not just what was saved through the CMS (see CMS Activity Log for that), but every change, from any source. Refreshes once a day at midnight (IST), and any time someone clicks "Update commit status" on the Actions page.
 
-Last updated: 2026-12-13 13:09 IST
+Last updated: 2026-12-13 18:05 IST
 
 ------------------------------------------------------------
 
-No builds in the last 30 days.
+1 of the last 15 shown below did NOT go live cleanly -- see below.
+
+------------------------------------------------------------
+
+Sunday, 13 December 2026
+------------------------
+  18:04  Claude: Add CMS buttons for stale-content and broken-image checks; use one checkout version
+          Build OK, but deploy still running -- this change may not be live yet.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49110154741
+  17:28  Claude: Tidy page addresses, improve link previews, comment accessibility, yearly checklist
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49106698031
+  17:21  Claude: Remove SMTP email step; fix accessibility findings; add Firestore rules reference
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49106076153
+  15:13  Claude: Remove compiled Python files committed by mistake and ignore them
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49094244259
+  15:11  Claude: Notify the tech team account from the weekly report issues
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49094067020
+  14:41  Claude: Run weekly checks Mondays 08:00 IST and email reports to the tech team
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49091172653
+  14:36  Claude: Add duplicate-URL, missing-alt and broken-image checks
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49090742985
+  14:31  Claude: Add alt text to the Class 11 play photo
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49090323690
+  14:30  sahyadri-techteam: Update 2026-07-25-class11-play.md
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49090173913
+  14:14  Claude: Rename the 2025 Football Camp post so it has its own URL
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49088747743
+  14:11  Claude: Add alt text to 63 older article and activity photos
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49088459006
+  14:06  Claude: Stop publishing the root helper scripts on the live site
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49087974375
+  14:00  Claude: Add weekly stale-content reminder; use slash URLs for posts and kfi
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49087472230
+  13:56  Claude: Make /activities/ work with the trailing slash
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49087042354
+  13:55  Claude: Update docs that still listed fixed issues as open
+          Build OK; deploy was stopped early because a newer change was saved right after it.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49086959671
+
+------------------------------------------------------------
+
+15 build(s) shown.
