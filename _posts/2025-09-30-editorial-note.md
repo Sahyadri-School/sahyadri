@@ -5,6 +5,7 @@ date: 2025-09-30
 subtitle: "Reya Shah (Grade 11)"
 category: September 2025
 image: "1TZb5xY-lM__cBCc1OIQuZZNZKKhqoVP2"
+image_alt: "A long line of students in white clothes walking in pairs along a tree-lined path, two girls at the front, one wearing a saffron, white and green sash."
 pinned: true
 tags: [literature]
 ---

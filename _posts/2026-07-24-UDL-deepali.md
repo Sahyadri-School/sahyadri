@@ -6,6 +6,7 @@ subtitle: "Deepali Soundattikar (Teacher)"
 profile-link: https://www.sahyadrischool.org/deepali-soundattikar/
 category: July 2026
 image: "1XukqBRf-oObHVkI_duRJZQ9vHn4NKkIq"
+image_alt: "A group of about twenty-five adults smiling for a group photograph in rows in front of a building entrance."
 tags: [academic, workshop]
 ---
 

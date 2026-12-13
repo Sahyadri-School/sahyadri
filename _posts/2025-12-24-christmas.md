@@ -6,6 +6,7 @@ subtitle: "Riddhim Inamke"
 subtitle2: "Swara Bathe (Grade 11)"
 category: December 2025
 image: "19lWWhw8ssmGyJ3mBzFrGD6SMrqnDy4Nf"
+image_alt: "A Christmas tree strung with small lights glowing in a dim room at night."
 tags: [festival, student-life]
 ---
 

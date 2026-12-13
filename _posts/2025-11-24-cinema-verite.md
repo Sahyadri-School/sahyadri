@@ -5,6 +5,7 @@ date: 2025-11-24
 subtitle: "Kaeya Gautam (Grade 10)"
 category: November 2025
 image: "1fSk5xqUB5RRN4TwnQsqUd0zAJos-gJxq"
+image_alt: "Poster for the film Eddington showing two men facing each other, one in a cowboy hat and sheriff's badge, with the names Joaquin Phoenix and Pedro Pascal at the top."
 tags: [student-life]
 ---
 

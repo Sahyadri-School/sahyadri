@@ -5,6 +5,7 @@ date: 2025-12-18
 subtitle: "Gatik Sirohia (Grade 9)"
 category: December 2025
 image: "1qhp8WR9AcW3GFTlJGEPoAqR_18YPU_RY"
+image_alt: "A cricket match on a dry ground with hills behind: a bowler in the middle of a delivery, a batter at the wicket and several fielders."
 tags: [sports]
 ---
 

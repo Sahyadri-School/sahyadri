@@ -12,6 +12,7 @@
 # - Multi-image gallery, up to 5 images via image/image2..image5 (falls
 #   back to the legacy 'image_id' field name for older activity posts),
 #   with optional per-image alt text via image_alt/image2_alt..image5_alt.
+#   Alt text is HTML-escaped on output, so quotes and apostrophes are safe.
 # - GitHub repository badges, article tags, comments.
 layout: base
 ---
@@ -149,7 +150,7 @@ layout: base
             <div class="post-image-cell">
               <img
                 src="https://lh3.googleusercontent.com/d/{{ img }}?sz=1200"
-                alt="{{ image_alts[forloop.index0] }}"
+                alt="{{ image_alts[forloop.index0] | escape }}"
                 class="post-img"
                 {% if forloop.index0 > 0 %}loading="lazy"{% endif %}
               >

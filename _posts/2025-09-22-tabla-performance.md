@@ -5,6 +5,7 @@ date: 2025-09-22
 subtitle: "Naysa Mehta (Grade 11)"
 category: September 2025
 image: "1ZJfJDtm8_UftxUYyts3cmR8qGiSO41pM"
+image_alt: "Six young boys sitting in a row on stage, each with a pair of tabla drums and a microphone, in front of a dark blue curtain."
 tags: [performing-arts]
 ---
 

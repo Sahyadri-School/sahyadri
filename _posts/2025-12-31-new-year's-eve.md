@@ -6,6 +6,7 @@ subtitle: "Avishi Chaudhary"
 subtitle2: "Ira Akode (Grade 8)"
 category: December 2025 
 image: "1BUMHl8CQ2LapGIu6vY3hkKHAsq0e5qah"
+image_alt: "A group of boys crouching and sitting close together in a hall, some in ties or a white dhoti, smiling and holding up a small black and white sign."
 tags: [festival, student-life]
 ---
 

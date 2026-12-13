@@ -5,6 +5,7 @@ date: 2025-12-20
 subtitle: "Yuana Garg (Grade 10)"
 category: December 2025
 image: "1B96jIAgio5XPr_qAHgTjOxq2C41cskJA"
+image_alt: "An athlete throwing a javelin at the moment of release, with other students watching from the edge of a dry track and a row of colourful flags behind them."
 tags: [sports]
 ---
 

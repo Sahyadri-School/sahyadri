@@ -7,6 +7,7 @@ category: June 2026
 tags:
   - assembly
 image: 1dRnNeG3kgKwTWkqK7k70US_tWQl7J8Df
+image_alt: "Students sitting on straw mats in a hall, facing a speaker who stands at the front beside a lectern."
 pinned: false
 ---
 By giving the reference to the famous musical film “Fiddler on the Roof” set in 1905 Russia, in which a father tried to battle between Jewish traditions and the modernity that is changing the world around him, Dr. Shirali loosely defined what traditions are - common customs that we relate to or are familiar with.

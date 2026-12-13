@@ -6,6 +6,7 @@ subtitle: "Reshma Shah (Teacher)"
 profile-link: https://www.sahyadrischool.org/dr-reshma-shah/
 category: August 2025
 image: "1_rwMHBbqkYLuPk2FXjp3y7YWQMOFuGFY"
+image_alt: "Women sitting on a mat in a community room, leaning forward with their arms stretched out in front of them in a group exercise, while other women in pink sit on sofas behind."
 tags: [community-service]
 ---
 

@@ -6,6 +6,7 @@ subtitle: "Ishita Pinnamaneni"
 subtitle2: "Prisha Shah (Grade 10)"
 category: December 2025
 image: "14QEQCTCEBaEAA-xplsd8YV4bQhTQoO1l"
+image_alt: "A girl in a teal shirt kicking a football on an artificial-turf pitch during a senior girls' match, with other players and spectators around her."
 tags: [sports]
 ---
 

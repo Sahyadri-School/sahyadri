@@ -6,6 +6,7 @@ subtitle: "Reya Shah"
 subtitle2: "Swara Bathe (Grade 11)"
 category: December 2025
 image: "1xKpmMkaglKHQL4PTfwaB2acjnc8TW4OB"
+image_alt: "A crowd of young people gathered around a table, leaning over to write on large sheets of paper in bright sunlight."
 tags: [student-life]
 ---
 

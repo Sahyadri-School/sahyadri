@@ -5,6 +5,7 @@ date: 2025-12-20
 subtitle: "Reya Shah (Grade 11)"
 category: December 2025
 image: "1ZFBdyGa3t30TQgndMKCMVno3YkPrgoV_"
+image_alt: "Seven girls in grey and teal shirts standing with their arms around each other on a basketball court, one holding a basketball and one with her arm in a sling."
 tags: [sports]
 ---
 

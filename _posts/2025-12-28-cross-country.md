@@ -5,6 +5,7 @@ date: 2025-12-28
 subtitle: "Kaeya Gautam (Grade 10)"
 category: December 2025
 image: "1nu-7OXmJYemVizUOQTa9ZCQ8Sa2O89va"
+image_alt: "Students running in a line along a dirt path between dry fields with palm trees in the distance, one boy in the foreground, during a cross-country run."
 tags: [sports]
 ---
 

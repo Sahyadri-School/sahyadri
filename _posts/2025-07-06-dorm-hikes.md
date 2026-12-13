@@ -5,6 +5,7 @@ date: 2025-07-06
 subtitle: "Dimpika Mittal (Grade 11)"
 category: July 2025
 image: "10mfr_b00RK5IlRW1ELHtNJGreGpXpw8l"
+image_alt: "Students in rain jackets, one holding an umbrella, walking along a muddy hill track with deep tyre ruts between thick green vegetation under a grey sky."
 tags: [student-life]
 ---
 

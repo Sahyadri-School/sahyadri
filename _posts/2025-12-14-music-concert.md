@@ -6,6 +6,7 @@ subtitle: "Kavya Raikar"
 subtitle2: "Veda Agrawal (Grade 9)"
 category: December 2025
 image: "1DAmPoia6meQh4ZCohUU7LSQc7wZwFjNo"
+image_alt: "Students sitting on red floor mats with their shoes left behind them, watching a large concert stage with big screens in the distance."
 tags: [performing-arts, student-life]
 ---
 

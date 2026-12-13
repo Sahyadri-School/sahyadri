@@ -5,6 +5,7 @@ date: 2025-09-14
 subtitle: "Aarav Mitra (Grade 12)"
 category: September 2025
 image: "1C0It0wcKjTpTk_UStB_EyotO__Ks48cI"
+image_alt: "A large group of students and staff smiling in gloves in front of a temple gateway on a forest path, beside a pile of bulging green rubbish bags collected in the cleanup."
 tags: [community-service]
 ---
 

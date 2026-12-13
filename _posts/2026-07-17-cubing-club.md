@@ -8,6 +8,7 @@ category: July 2026
 tags:
   - student-life
 image: 1xShykYQiD6_zlxZreQ2r6eFmhqU7Ciwv
+image_alt: "Students sitting around a table with notebooks and puzzle cubes, laughing, while another student gestures near a blackboard behind them."
 pinned: false
 image-focus: center
 ---

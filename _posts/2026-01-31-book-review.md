@@ -5,6 +5,7 @@ date: 2026-01-31
 subtitle: "Aadya Tyagi (Grade 11)"
 category: January 2026
 image: "1zcJzXsM_YgORoAsHfOgiVZP84AAfVS8Q"
+image_alt: "Cover of the book The Mysterious Howling by Maryrose Wood, from The Incorrigible Children of Ashton Place series, showing three children in front of a dark hole in a wall with glowing eyes inside."
 tags: [literature]
 ---
 

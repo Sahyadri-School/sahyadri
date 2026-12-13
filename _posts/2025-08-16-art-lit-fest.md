@@ -5,6 +5,7 @@ date: 2025-08-16
 subtitle: "Aadya Tyagi (Grade 11)"
 category: August 2025
 image: "1FL6vNWqFNyBjUHCKzonI3e_OTaIUvWVt"
+image_alt: "A noticeboard headed \"Couplets\" covered in handwritten and illustrated poems on sheets of paper, decorated with drawings of flowers, ice creams and rainbows."
 tags: [literature, performing-arts]
 ---
 

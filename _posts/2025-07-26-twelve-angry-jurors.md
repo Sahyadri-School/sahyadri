@@ -5,6 +5,7 @@ date: 2025-07-26
 subtitle: "Nayantara Wakankar (Grade 11)"
 category: July 2025
 image: "1HIMJVtcxCU24W0djPx4D6mDTOUB17_00"
+image_alt: "Students performing the play Twelve Angry Jurors on a hall stage, several standing in a group in animated discussion while an audience of students watches from the floor."
 tags: [performing-arts]
 ---
 

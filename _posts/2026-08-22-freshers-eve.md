@@ -6,10 +6,15 @@ subtitle2: Puneeth Dasari (Class 11)
 category: August 2026
 date: 2026-08-22
 image: 1dJjcw8-qtcvrKUdh30Uw1jx1Tu5MNQgp
+image_alt: "Two girls sitting on chairs on a stage with microphones, one playing an acoustic guitar and the other holding a sheet of paper, in front of a backdrop of paper boats, waves and cotton-wool clouds."
 image2: 1gDUVAEugJrr0zSgGCdrNRBSuJuwnZUIO
+image2_alt: "A girl in a long grey dress and anklets in a dance pose with one arm curved over her head, on a stage with paper boats and blue waves behind her."
 image3: 1MRFNghVi7jY4tOguukVrvSew0gb8Vfa9
+image3_alt: "Two boys standing on a stage holding microphones and sheets of paper, presenting in front of a backdrop of cotton-wool clouds."
 image4: 1kF6Z5Y53oGGqZwyrZzw9-TC75gSX3coR
+image4_alt: "A student in a red kurta holding a microphone and a sheet of paper on a stage with a sea-themed backdrop."
 image5: 1PcxeJNwOKVq-2u-onAi1BOotYzBLxaqr
+image5_alt: "A boy in a checked shirt sitting barefoot on a chair on a stage, playing a small stringed instrument in front of a microphone."
 tags:
   - student-life
   - performing-arts

@@ -5,6 +5,7 @@ date: 2025-08-21
 subtitle: "Aarav Mitra (Grade 12)"
 category: August 2025
 image: "1qeDyvcXeuqh4Dlj8msxS1z0gYjYjh6LA"
+image_alt: "Two girls in training kit running after a football on an artificial-turf pitch, with a few onlookers and trees in the background."
 tags: [sports, workshop]
 ---
 

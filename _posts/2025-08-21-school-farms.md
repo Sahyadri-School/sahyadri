@@ -6,6 +6,7 @@ subtitle: "Deepa More (Teacher)"
 profile-link: https://www.sahyadrischool.org/deepa-more/
 category: August 2025
 image: "1nMXxx7WPnw-Houk74Va_VevCGAwaVn-S"
+image_alt: "Baskets of freshly harvested produce from the school farm, including spring onions, green chillies, curry leaves, aubergines, small yellow fruit and red flowers."
 tags: [community-service]
 ---
 

@@ -5,6 +5,7 @@ date: 2025-12-20
 subtitle: "Maian Rangad (Grade 11)"
 category: December 2025
 image: "1RgA6kOBxPSRDUTRHaloDzW8OIf3K4evU"
+image_alt: "A boy in dark sports kit kicking a football high into the air on a dry field, with two other players behind him."
 tags: [sports]
 ---
 

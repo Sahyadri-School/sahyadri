@@ -5,6 +5,7 @@ date: 2025-08-12
 subtitle: "Aarna Gautam (Grade 10)"
 category: August 2025
 image: "1aA_nuonDIQfsxQb3KSsoJ8L5R-drKjRi"
+image_alt: "A group of girls in kurtas and salwar suits posing close together on a stage floor, their hands in dance mudras and some arms arched overhead, in front of a blue curtain."
 tags: [performing-arts]
 ---
 

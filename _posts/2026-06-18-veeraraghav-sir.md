@@ -7,6 +7,7 @@ category: June 2026
 tags:
   - assembly
 image: 1ZvMQcsZpddy0dp4TBQSUjfKetOg5_waR
+image_alt: "A large hall where students and staff sit on mats facing a speaker standing at the front with one arm raised."
 pinned: false
 ---
 Mr. T.M. Veeraraghav, an Ex-NDTV, The Hindu, CNN IBC and Ex-Professor at The School of Modern Media at UPES (SoMM) in Dehradun visited the school early in this term. 

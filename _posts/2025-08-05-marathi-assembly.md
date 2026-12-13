@@ -5,6 +5,7 @@ date: 2025-08-05
 subtitle: "Swara Bathe (Grade 11)"
 category: August 2025
 image: "1UvSe0jGCgAsGMwPJtmITVLhHkCaoXoTv"
+image_alt: "Two rows of boys in white kurtas standing on a stage in front of a screen showing Marathi lyrics, with blue curtains behind them."
 tags: [assembly, performing-arts]
 ---
 

@@ -8,6 +8,7 @@ category: September 2026
 tags:
   - community-service
 image: 101CSC5XrLgU8xa7BWhLSnV1EXlBXAEtt
+image_alt: "Women sitting in a circle on the floor of a room, talking and smiling together, with one woman in a purple dress seated on a chair."
 pinned: false
 ---
 Story telling and music listening for the baby in womb 

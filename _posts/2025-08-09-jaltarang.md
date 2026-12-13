@@ -5,6 +5,7 @@ date: 2025-08-09
 subtitle: "Ashrith Reddy (Grade 11)"
 category: August 2025
 image: "1rfC1j1spBH8lAZ9K9nivHDKrI5J6vipC"
+image_alt: "A musician in a yellow kurta sitting cross-legged on stage, playing a row of porcelain bowls of different sizes, with microphones set up around them."
 tags: [performing-arts, assembly]
 ---
 

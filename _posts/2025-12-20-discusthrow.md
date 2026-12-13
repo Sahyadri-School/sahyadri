@@ -5,6 +5,7 @@ date: 2025-12-20
 subtitle: "Riddhim Inamke (Grade 11)"
 category: December 2025
 image: "1aOJk246CLTgyirduLqIuPeJ_6Uh84kMK"
+image_alt: "A discus thrower inside a protective net cage, with the discus in the air above, and teammates and spectators watching across the field."
 tags: [sports]
 ---
 

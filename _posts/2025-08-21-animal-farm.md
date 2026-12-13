@@ -5,6 +5,7 @@ date: 2025-08-21
 subtitle: "Asha Karkal (Grade 8)"
 category: August 2025
 image: "1_pcGGsr5hO-oY-dvOHPhLIYXm3g3C1CB"
+image_alt: "An ink and watercolour illustration for a Grade 8 Animal Farm project: a pig in the foreground, a red barn, furrowed fields and windmills, and a cloud of dark smoke containing the words \"All animals are equal\"."
 tags: [academic, literature]
 ---
 
