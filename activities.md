@@ -2,8 +2,10 @@
 # FILE: activities.md
 # PURPOSE: Activities listing page. Custom tabbed-by-year template (inline <style> block)
 # similar to posts.md/kfi.html. Pulls from _activities collection.
+# permalink /activities/ (like /posts/ and /kfi/): both /activities and /activities/ work.
 layout: page
 title: "Activities"
+permalink: /activities/
 share-description: "Workshops, events and activities at Sahyadri School, grouped by academic year."
 ---
 

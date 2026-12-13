@@ -35,7 +35,7 @@ maintenance-bypass-key: ""
 # Navigation Bar
 # -----------------------------------------------------------------------------
 navbar-links:
-  Activities: "activities"
+  Activities: "activities/"
   Krishnamurti: "kfi"
   Newsletter: "posts"
   Profiles: "profiles"
