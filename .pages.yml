@@ -553,6 +553,24 @@ actions:
       message: Checks every link on the site that points to another website. It takes a few minutes and never changes the site. If a link is broken, it is reported in the "External Link Check" issue on GitHub.
       button: Run the check
 
+  - name: check-stale-content
+    label: Check for stale content
+    workflow: stale-content.yml
+    ref: current
+    confirm:
+      title: Check for sections with no recent entry?
+      message: Looks at the newest entry in Newsletter, Activities, Photos, Videos and Krishnamurti and updates the "Stale Content" issue on GitHub. Takes under a minute and never changes the site. It also runs by itself every Monday morning.
+      button: Run the check
+
+  - name: check-broken-images
+    label: Check for broken images
+    workflow: broken-images.yml
+    ref: current
+    confirm:
+      title: Check that every image loads?
+      message: Asks Google whether each picture used on the site can be seen by an ordinary visitor and updates the "Broken Images" issue on GitHub. Takes a minute or two and never changes the site. It also runs by itself every Monday morning. Use it after fixing a Drive sharing setting.
+      button: Run the check
+
   - name: update-cms-activity-log
     label: Update CMS activity log
     workflow: cms-activity-log.yml

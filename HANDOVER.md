@@ -53,7 +53,7 @@ The CMS only covers *content*. Changes to how the site looks or works (CSS, HTML
 | **Yearly Checklist** | 1 June, 08:00 IST (02:30 UTC) | Opens a GitHub issue called "New school year checklist 2027–28" (the years change) that lists the tasks in section 6 below. Tick them off and close the issue. It reads the tasks from section 6, so edit the checklist there. It never opens the same issue twice |
 
 Notes:
-- The two daily pages can also be refreshed by hand with the buttons on the CMS **Actions** page, which is also where a run of the link check can be started.
+- The two daily pages can also be refreshed by hand with the buttons on the CMS **Actions** page, which is also where the link check, the stale-content check and the broken-images check can be started (use the last one after fixing a Drive sharing setting).
 - GitHub often starts scheduled jobs **hours late**. That is normal; the page itself shows when it was really updated.
 - A link-check report is **not always a real problem.** Other websites sometimes refuse automated visits. Open the link in your browser first; if it works, close the issue and move on.
 
