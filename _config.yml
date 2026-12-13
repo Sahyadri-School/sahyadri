@@ -268,7 +268,13 @@ exclude:
   - HANDOVER.md
   - CLAUDE.md
   - cms-activity-log.md
+  - check_content_metadata.rb
+  - check_external_links.rb
+  - check_links.rb
   - check_stale_content.py
+  - generate_cms_log.py
+  - generate_commit_status.py
+  - report_external_links.py
   - commit-status.md
   - Gemfile
   - Gemfile.lock
