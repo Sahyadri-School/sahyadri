@@ -166,7 +166,7 @@ links:
 
 - `thumbnail_path` is a **local** image (upload a cover-page screenshot to `assets/Ninads/` or `assets/GeethGunjan/` first, then reference it here — this is the one field in this whole guide that isn't a Google Drive ID).
 - `pdf_path` is a direct-download Drive link built from the file ID: `https://drive.google.com/uc?export=download&id=FILE_ID`.
-- `geeth-gunjan.md` currently has two cards sharing the same thumbnail image by mistake (see `README.md`'s "Known gaps" section) — if you're fixing that, this is the pattern to follow for the corrected thumbnail.
+- `geeth-gunjan.md` uses this same pattern for its two cards, each with its own Drive thumbnail ID.
 
 ---
 

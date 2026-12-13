@@ -86,7 +86,6 @@ Editing posts and photos in the CMS is routine. Changing CSS, HTML or templates 
 - Do not write `{%` or `{{` inside Liquid comments or in free text of a template; the template engine reads them even there, and one such slip once stopped the build.
 - Keep this guide and the README up to date whenever something about the set-up changes.
 
-## 8. Small known issues (as of October 2026)
+## 8. Small known issues (as of December 2026)
 
-- On the Geet Gunjan page (`geeth-gunjan.md`) the two cards share one thumbnail image; each needs its own Drive file ID.
 - The weekly link check was set (October 2026) to ignore the "415" reply and to go slower, because it kept flagging working links on the school's main website. It can still occasionally report a link that is fine; open it in a browser before worrying.

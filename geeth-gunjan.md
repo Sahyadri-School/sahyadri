@@ -1,7 +1,7 @@
 ---
 # FILE: geeth-gunjan.md
-# PURPOSE: Geeth Gunjan document listing page. NOTE: known issue — two cards share the same
-# Google Drive thumbnail ID; needs the correct second document ID from the site owner.
+# PURPOSE: Geeth Gunjan document listing page. Each of the two cards has its own
+# Google Drive thumbnail ID (the second was corrected in October 2026).
 layout: page
 title: Geet Gunjan
 subtitle: Click on a thumbnail to download Geet Gunjan

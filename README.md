@@ -261,5 +261,4 @@ Both scripts exist because the plain `htmlproofer` CLI doesn't auto-discover a c
 
 ## Known gaps
 
-- **`geeth-gunjan.md`** has two PDF cards ("Original" and "English Transliterated") sharing the same thumbnail image; a comment in the file flags this as needing the correct second thumbnail's Google Drive file ID.
 - Analytics is confirmed active and tracking real traffic (a Google Analytics dashboard has shown live data), but none of the repo's own tracking `_includes` (`gtag.html`, `gtm_head.html`, `google_analytics.html`, `cloudflare_analytics.html`, `matomo.html`, `analytics.html`) have a config value set in `_config.yml` to fire them — so whatever's actually tracking is set up outside this repo (plausibly at the Cloudflare/DNS level, given the site is proxied through it), not through any of these dormant hooks. `mathjax.html` remains a separate, unused theme hook.

@@ -64,7 +64,8 @@ A "notify me about new issues" form, `_includes/newsletter-signup.html`. **Not c
 
 Until both are resolved, treat this feature as unfinished: re-enabling the include without fixing the EmailJS misconfiguration above would go live with the same broken auto-reply bug.
 
-## Known open items (as of October 2026)
+## Known open items (as of December 2026)
 
-- `geeth-gunjan.md`: the two cards share one thumbnail; each needs its own Drive file ID.
-- The maintenance bypass key in `_config.yml` is public; it only lets someone preview the site during maintenance.
+- The newsletter signup form is still off (see above).
+- Content is stale in some sections: Krishnamurti and Activities have had no new entries for about a year and nine months respectively, and the Newsletter has nothing after 22 September 2026. This needs the CMS owners, not a code change.
+- The maintenance bypass key in `_config.yml` is blank (disabled). If someone sets one, it is public; it only lets someone preview the site during maintenance.
