@@ -48,6 +48,7 @@ The CMS only covers *content*. Changes to how the site looks or works (CSS, HTML
 | **Update CMS Activity Log** | Daily, scheduled for 03:00 UTC (08:30 IST) | A plain-text list of recent CMS edits in the CMS sidebar |
 | **Update Commit Status** | Daily, scheduled for 18:30 UTC (midnight IST) | A list of recent builds and whether each went live, in the CMS sidebar |
 | **External Link Check** | Mondays, 06:00 UTC (11:30 IST) | Checks links to *other* websites. If it finds trouble it opens (or reopens) a GitHub issue called "External Link Check". When everything is clean it stays quiet, or closes the issue if one was open |
+| **Stale Content Check** | Mondays, 07:17 UTC (12:47 IST) | Opens a GitHub issue called "Stale Content" when a section (Newsletter, Activities, Photos, Videos, Krishnamurti) has had no new entry for longer than its limit (listed in `check_stale_content.py`). Only a reminder. It adds a comment only when the list of overdue sections changes; close the issue if a gap is expected (holidays). It closes itself once every section is current |
 
 Notes:
 - The two daily pages can also be refreshed by hand with the buttons on the CMS **Actions** page, which is also where a run of the link check can be started.
@@ -66,6 +67,7 @@ Notes:
 | Pages CMS says you cannot edit or sees no repository | That person's GitHub account needs write access to the repository; also try signing out and in |
 | A browser warning about the certificate, or the whole site is down | `githubstatus.com`, then repo Settings → Pages (custom domain, HTTPS), then DNS with the domain administrator |
 | An "External Link Check" issue appears | See section 4: open the links in a browser before worrying |
+| A "Stale Content" issue appears | A section has had no new entry for a while; add content in the CMS, or close the issue if the gap is expected |
 
 If you are stuck, do not guess-edit files. Ask the person who manages the repository.
 

@@ -1,0 +1,37 @@
+name: Stale Content Check
+
+# Runs weekly (Mondays 07:17 UTC) and can be started by hand from the Actions
+# tab. Reads only the files in the repository (no build, no network except the
+# GitHub API) and keeps one GitHub Issue, "Stale Content", listing sections
+# with no recent entry. Reminder only: it never blocks a deploy and never
+# changes the site. The limits per section are in check_stale_content.py.
+on:
+  schedule:
+    - cron: "17 7 * * 1"
+  workflow_dispatch:
+    inputs:
+      # Accepted so a Pages CMS button could start this too; blank is fine.
+      payload:
+        description: "Filled in by a Pages CMS button; leave blank when running from GitHub"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check-stale-content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+
+      - name: Check how recent each section is
+        run: |
+          pip install --quiet requests
+          python3 check_stale_content.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
