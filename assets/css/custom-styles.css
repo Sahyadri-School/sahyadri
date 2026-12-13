@@ -55,6 +55,7 @@
  *   36. Site-wide announcement banner
  *   37. Article share button (WhatsApp)
  *   38. Newsletter signup form
+ *   39. Contrast fixes found by the December 2026 accessibility audit
  */
 
 
@@ -3273,4 +3274,52 @@ html.dark-mode .nl-signup-input {
 
 html.dark-mode .nl-signup-status {
     color: #e0e0e0;
+}
+
+
+/* ============================================================
+   39. CONTRAST FIXES (December 2026 accessibility audit)
+   An axe-core run (WCAG 2 A and AA) on the live site found these. Colour
+   pairs and ratios were computed, not guessed:
+   - Year tabs: #718096 on white was 4.02:1; #667085 is 4.97:1. In dark
+     mode the green active tab (#5f745f on #1a1a1a, 3.44:1) becomes
+     #8fae8f (7.14:1) and the plain tab #9aa8bd (7.22:1).
+   - Dark-mode post dates: --mid-col #858585 on the card colour #242424
+     was 4.21:1; #9a9a9a is 5.52:1.
+   - Krishnamurti captions: link #008aff on white was 3.45:1; #0066cc is
+     5.57:1 (dark mode uses a light blue, #5db0ff, 7.56:1 on #1a1a1a).
+   - Links inside a sentence (the homepage intro, article and activity
+     text) differed from the surrounding text by colour alone (2.19:1 in
+     light mode, 1.28:1 in dark), which fails "links in text must be
+     distinguishable". They are underlined instead. index.md marks the
+     homepage paragraph with the home-links class.
+   ============================================================ */
+.tab-link {
+    color: #667085;
+}
+.tab-link:hover, .tab-link.active {
+    color: #5f745f;
+}
+.dark-mode {
+    --mid-col: #9a9a9a;
+}
+html.dark-mode .tab-link {
+    color: #9aa8bd;
+}
+html.dark-mode .tab-link:hover,
+html.dark-mode .tab-link.active {
+    color: #8fae8f;
+    border-bottom-color: #8fae8f;
+}
+.home-links a {
+    text-decoration: underline;
+}
+.blog-post p a {
+    text-decoration: underline;
+}
+.video-caption a {
+    color: #0066cc;
+}
+html.dark-mode .video-caption a {
+    color: #5db0ff;
 }

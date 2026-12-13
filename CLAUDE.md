@@ -25,8 +25,8 @@ Other documents: `README.md` (technical), `HANDOVER.md` (where everything lives,
 - **Weekly:** `check_drive_images.py` (workflow `broken-images.yml`) keeps a "Broken Images" issue listing Drive image IDs that do not load for a signed-out visitor (usually a file not shared "Anyone with the link can view"); `--dry-run` prints the report without touching GitHub.
 - **Every push** (advisory, never blocks): `check_content_metadata.rb` warns about malformed or repeated Drive IDs, two files in one collection that build to the same URL (e.g. two posts named `football-camp` overwrite each other), and article images with no `image_alt`.
 - **Weekly:** `check_stale_content.py` (workflow `stale-content.yml`) keeps a "Stale Content" issue listing sections with no recent entry; limits are in the script, `--dry-run` prints the report without touching GitHub.
-- **Schedule and email:** all three weekly checks run Mondays 08:00 IST (cron `30 2 * * 1`, UTC; runs can start late). Each ends with `send_report_email.py`, which emails the issue text to `techteam@sahyadrischool.org` through SMTP secrets (`SMTP_HOST`, `SMTP_USERNAME`, `SMTP_PASSWORD`, optional `SMTP_PORT`) that only the owner can add in GitHub settings; without them it does nothing. Never put those values in the repo.
-- **Tech team notification (no secrets):** the three report scripts end every issue body and comment with `cc @sahyadri-techteam` (constant `NOTIFY`), so GitHub emails that account. For reliable delivery that account should have repo access, a verified `techteam@sahyadrischool.org` email, and Watch → Custom → Issues. The SMTP email step is an optional extra.
+- **Schedule:** all three weekly checks run Mondays 08:00 IST (cron `30 2 * * 1`, UTC; runs can start late).
+- **Tech team notification (no secrets):** the three report scripts end every issue body and comment with `cc @sahyadri-techteam` (constant `NOTIFY`), so GitHub emails that account. For reliable delivery that account should have repo access, a verified `techteam@sahyadrischool.org` email, and Watch → Custom → Issues. There is no SMTP email step (it was tried and removed: it needed an app password the school's Google account could not give); the GitHub mention is the only route.
 - **Before a pull request:** build locally; open the changed pages in light and dark mode (the dark-mode switch toggles a `dark-mode` class on `<html>`) and at phone width; for layout problems read real measurements in a headless Chromium.
 
 ## Map of the repository
@@ -49,6 +49,7 @@ Other documents: `README.md` (technical), `HANDOVER.md` (where everything lives,
 - `position: sticky` only moves inside its parent's box (a wrapper exactly as tall as the sticky child leaves it no room), and `overflow-x: hidden` on `html` or `body` breaks sticky; the site uses `overflow-x: clip`.
 - The navbar is `position: fixed` and **changes height**: about 109px at the top of the page and 69px once scrolled 50px on screens 1200px and wider (a padding transition). Anything positioned against it has to follow. `ResizeObserver` watches the content box by default and misses padding changes, so observe with `{ box: 'border-box' }`.
 - `getAttribute()` returns decoded text; putting it back through `innerHTML` re-parses it as markup. Build DOM with `createElement` / `textContent`.
+- An accessibility run (axe-core) on the live pages once reported a 404 for `/posts/pygment_highlights.css`. It was the tool, not the site: axe re-fetches `@import`ed stylesheets and resolves them against the page address. A plain browser asks for `/assets/css/pygment_highlights.css` and gets 200. Check with a request log before "fixing" such a finding. The December 2026 axe run (WCAG 2 A/AA, 8 pages x desktop/phone x light/dark) is clean after the fixes in section 39 of `custom-styles.css`; re-run it after big visual changes.
 - Anything stored in Firestore can be written by any signed-in visitor (the rules decide how much). Escape every value and only turn a stored URL into a link after checking its scheme (`approve.html` does this).
 
 **Automation and the CMS**
@@ -58,7 +59,7 @@ Other documents: `README.md` (technical), `HANDOVER.md` (where everything lives,
 
 ## Comments system (Firebase)
 
-The widget is `_includes/firebase-comments.html`; moderation is `approve.html`, opened from an email link. The **Firestore security rules are not in this repository**; they are published in the Firebase console (project `comments-for-connect`). What the rules assume of the widget: a new comment has exactly the fields the widget writes, starts unapproved with no likes or reactions, and its `pageUrl` is on `connect.sahyadrischool.org`; likes and reactions only change the signed-in person's own entry; authors can edit their text only until it is approved, and can delete at any time; only the moderator account approves. **If you change what the widget writes, the rules must change with it, and only the user can publish them:** write the new rules out in full and explain how to test them.
+The widget is `_includes/firebase-comments.html`; moderation is `approve.html`, opened from an email link. The **Firestore security rules are not in this repository** (`FIRESTORE-RULES.md` lists what they must enforce and has a slot for a dated copy); they are published in the Firebase console (project `comments-for-connect`). What the rules assume of the widget: a new comment has exactly the fields the widget writes, starts unapproved with no likes or reactions, and its `pageUrl` is on `connect.sahyadrischool.org`; likes and reactions only change the signed-in person's own entry; authors can edit their text only until it is approved, and can delete at any time; only the moderator account approves. **If you change what the widget writes, the rules must change with it, and only the user can publish them:** write the new rules out in full and explain how to test them.
 
 ## Newsletter signup (EmailJS) — currently disabled, as of October 2026
 
@@ -73,4 +74,10 @@ Until both are resolved, treat this feature as unfinished: re-enabling the inclu
 
 - The newsletter signup form is still off (see above).
 - Content is stale in some sections: Krishnamurti and Activities have had no new entries for about a year and nine months respectively, and the Newsletter has nothing after 22 September 2026. This needs the CMS owners, not a code change.
+- Saved for later (suggested December 2026, not started; each needs the owners):
+  1. GitHub access: keep at least two owners of the Sahyadri-School organization and store their 2FA recovery codes where the next team can find them; add an "if you are locked out" section to `HANDOVER.md`.
+  2. Google Drive ownership: all images and PDFs are Drive files; if the owning account is deleted they vanish. Move them to a shared drive owned by a school account.
+  3. Name a person responsible for each section (Newsletter, Activities, Photos, Videos, Krishnamurti) in `HANDOVER.md`; the Stale Content issue is only useful if someone acts on it.
+  4. Finish the newsletter signup (EmailJS fix and bulk-send choice, see above).
+  5. Copy the live Firestore rules into `FIRESTORE-RULES.md` (it has an empty slot for them; they can only be read from the Firebase console).
 - The maintenance bypass key in `_config.yml` is blank (disabled). If someone sets one, it is public; it only lets someone preview the site during maintenance.

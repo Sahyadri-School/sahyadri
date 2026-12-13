@@ -36,18 +36,3 @@ jobs:
           python3 check_drive_images.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      # Emails the result to the tech team. Skipped quietly unless the SMTP
-      # secrets exist (see send_report_email.py); never fails the check.
-      - name: Email the report
-        if: always()
-        continue-on-error: true
-        run: |
-          pip install --quiet requests
-          python3 send_report_email.py "Broken Images" "Broken images check"
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-          SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
-          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
