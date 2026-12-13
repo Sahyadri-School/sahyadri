@@ -7,6 +7,9 @@ category: August 2025
 image: "1gTX0vXVVjQVDLM4v_3jBDD0r3bB3rkwC"
 image_alt: "Several students' wrists and forearms held together in the middle of a circle, each wearing colourful handmade friendship bands, one band reading \"FRIEND\"."
 tags: [student-life, festival]
+redirect_from:
+  - "/posts/friendship's-day"
+comments_path: "/posts/friendship's-day"
 ---
 Friendship Day is one of the most anticipated events in Sahyadri. As every year, it was hosted by the Grade 9 students. They picked the nostalgic theme of ‘cartoons’, which reflected in the decor, activities, and menu of the event. 
 

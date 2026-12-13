@@ -6,6 +6,9 @@ subtitle: "Rachit Agrawal (Grade 11)"
 category: August 2025
 pinned: true
 tags: [literature]
+redirect_from:
+  - "/posts/editor's-note"
+comments_path: "/posts/editor's-note"
 ---
 
 Dear Sahyadrians,

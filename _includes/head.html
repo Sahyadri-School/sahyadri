@@ -89,7 +89,12 @@
     {%- if page.share-description -%}
       {{ page.share-description | strip_html | xml_escape }}
     {%- elsif page.subtitle -%}
-      {{ page.subtitle | strip_html | xml_escape }}
+      {%- comment -%} An article's subtitle is only the author line, which makes a poor link preview on its own, so add the start of the text after it. {%- endcomment -%}
+      {%- assign lede = '' -%}
+      {%- if page.layout == 'post' -%}
+        {%- assign lede = page.excerpt | strip_html | strip_newlines | strip | truncatewords: 28 | xml_escape -%}
+      {%- endif -%}
+      {{ page.subtitle | strip_html | xml_escape }}{% if lede != '' %} — {{ lede }}{% endif %}
     {%- else -%}
       {%- assign excerpt_length = site.excerpt_length | default: 50 -%}
       {%- assign auto_description = page.content | strip_html | xml_escape | truncatewords: excerpt_length | strip -%}

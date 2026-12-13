@@ -1,0 +1,37 @@
+name: Yearly Checklist
+
+# Runs once a year, on 1 June at 08:00 IST (02:30 UTC), and can be started by
+# hand from the Actions tab. Opens one GitHub Issue, "New school year checklist
+# 2027-28" (the year changes), listing the tasks in section 6 of HANDOVER.md and
+# mentioning the tech team account so GitHub emails it. Does nothing if that
+# issue already exists. Never touches the site. See open_yearly_checklist.py.
+on:
+  schedule:
+    - cron: "30 2 1 6 *"
+  workflow_dispatch:
+    inputs:
+      # Accepted so a Pages CMS button could start this too; blank is fine.
+      payload:
+        description: "Filled in by a Pages CMS button; leave blank when running from GitHub"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  open-checklist:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+
+      - name: Open this year's checklist issue
+        run: |
+          pip install --quiet requests
+          python3 open_yearly_checklist.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -37,6 +37,12 @@
      any time; only the moderator account may approve. If you change what
      this widget writes, the rules must change with it (see CLAUDE.md).
 
+     ACCESSIBILITY: the sort menu and both text boxes carry aria-labels, the
+     like and reaction buttons carry aria-pressed, and announce() writes to a
+     hidden status region after a post. Keep these when editing the markup.
+     The optional page front matter comments_path (see pageUrl below) keeps an
+     old comment thread attached to a page that was renamed.
+
      SECURITY: every stored value is untrusted (any signed-in visitor can
      write to Firestore), so all text goes through escapeHtml() before it is
      put into markup. Never insert a stored value with innerHTML unescaped.
@@ -67,8 +73,10 @@
     </span>
   </div>
 
+  <div id="comments-status" class="sc-sr-only" role="status" aria-live="polite"></div>
+
   <div id="comments-form" style="display:none;">
-    <textarea id="comments-textarea" class="sc-textarea" maxlength="2000" placeholder="Add a comment..."></textarea>
+    <textarea id="comments-textarea" class="sc-textarea" maxlength="2000" placeholder="Add a comment..." aria-label="Write a comment" aria-describedby="comments-char-count"></textarea>
     <span id="comments-char-count" class="sc-char-count">0 / 2000</span>
     <button id="comments-submit-btn" class="sc-btn">Post comment</button>
   </div>
@@ -130,8 +138,11 @@
   const MODERATION_EMAIL_ENABLED = !!(EMAILJS_SERVICE_ID && EMAILJS_TEMPLATE_ID && EMAILJS_PUBLIC_KEY && MODERATOR_EMAIL);
 
   // Comments are keyed by page: origin + path, with no query string or hash,
-  // so one article has one thread however a visitor arrived at it.
-  const pageUrl = window.location.origin + window.location.pathname;
+  // so one article has one thread however a visitor arrived at it. If a page
+  // is renamed, its front matter can set comments_path to the OLD path so the
+  // existing thread stays attached (the value is still on this domain, so the
+  // Firestore rules are unaffected). Normally unset, so the real path is used.
+  const pageUrl = window.location.origin + ({{ page.comments_path | jsonify }} || window.location.pathname);
   const MAX_LENGTH = 2000;
   const REACTION_EMOJIS = ["👍", "❤️", "😂", "😮", "😢"];
 
@@ -200,6 +211,12 @@
     countEl.classList.toggle("sc-near-limit", len > MAX_LENGTH * 0.9);
   }
 
+  // Says something to screen-reader users without changing what sighted visitors see.
+  function announce(message) {
+    const el = document.getElementById("comments-status");
+    if (el) el.textContent = message;
+  }
+
   // --- Post a new top-level comment ---
   submitBtn.addEventListener("click", async () => {
     const text = textarea.value.trim();
@@ -207,6 +224,7 @@
     submitBtn.disabled = true;
     try {
       await postComment(text, null);
+      announce("Your comment was posted. It will appear for everyone once a moderator approves it.");
       textarea.value = "";
       updateCharCount(textarea, charCountEl);
     } catch (err) {
@@ -445,7 +463,7 @@
       const count = Object.keys(reactors).length;
       const active = !!(currentUser && reactors[currentUser.uid]);
       return `
-        <button class="sc-emoji-btn${active ? " sc-active" : ""}" data-action="reaction" data-id="${safeId}" data-emoji="${emoji}" data-active="${active}" aria-label="React with ${emoji}">
+        <button class="sc-emoji-btn${active ? " sc-active" : ""}" data-action="reaction" data-id="${safeId}" data-emoji="${emoji}" data-active="${active}" aria-pressed="${active}" aria-label="React with ${emoji}">
           <span>${emoji}</span>${count > 0 ? `<span class="sc-emoji-count">${count}</span>` : ""}
         </button>
       `;
@@ -469,7 +487,7 @@
           </div>
           <p class="sc-comment-text">${safeText}</p>
           <div class="sc-actions">
-            <button class="sc-like-btn${userLiked ? " sc-active" : ""}" data-action="like" data-id="${safeId}" data-active="${userLiked}" aria-label="Like this comment">
+            <button class="sc-like-btn${userLiked ? " sc-active" : ""}" data-action="like" data-id="${safeId}" data-active="${userLiked}" aria-pressed="${userLiked}" aria-label="Like this comment">
               <span>${userLiked ? "❤️" : "🤍"}</span>${likeCount > 0 ? `<span class="sc-like-count">${likeCount}</span>` : ""}
             </button>
             ${reactionButtons}
@@ -559,7 +577,7 @@
     const wrapper = document.createElement("div");
     wrapper.className = "sc-reply-compose";
     wrapper.innerHTML = `
-      <textarea maxlength="${MAX_LENGTH}" placeholder="Write a reply..."></textarea>
+      <textarea maxlength="${MAX_LENGTH}" placeholder="Write a reply..." aria-label="Write a reply"></textarea>
       <div class="sc-reply-compose-actions">
         <button type="button" class="sc-btn sc-btn-small sc-reply-submit">Post reply</button>
         <button type="button" class="sc-btn sc-btn-ghost sc-reply-cancel">Cancel</button>
@@ -577,6 +595,7 @@
       btn.disabled = true;
       try {
         await postComment(text, parentId);
+        announce("Your reply was posted. It will appear for everyone once a moderator approves it.");
         wrapper.remove();
       } catch (err) {
         console.error("Failed to post reply:", err);

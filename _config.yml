@@ -277,6 +277,7 @@ exclude:
   - generate_cms_log.py
   - generate_commit_status.py
   - report_external_links.py
+  - open_yearly_checklist.py
   - commit-status.md
   - Gemfile
   - Gemfile.lock
@@ -294,6 +295,7 @@ exclude:
 # -----------------------------------------------------------------------------
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 
 # -----------------------------------------------------------------------------

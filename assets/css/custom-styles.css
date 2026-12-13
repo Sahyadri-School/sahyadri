@@ -3288,6 +3288,9 @@ html.dark-mode .nl-signup-status {
      was 4.21:1; #9a9a9a is 5.52:1.
    - Krishnamurti captions: link #008aff on white was 3.45:1; #0066cc is
      5.57:1 (dark mode uses a light blue, #5db0ff, 7.56:1 on #1a1a1a).
+   - Comment box: .sc-sr-only hides the "your comment was posted" message
+     from the eye but not from screen readers (see announce() in
+     _includes/firebase-comments.html).
    - Links inside a sentence (the homepage intro, article and activity
      text) differed from the surrounding text by colour alone (2.19:1 in
      light mode, 1.28:1 in dark), which fails "links in text must be
@@ -3322,4 +3325,15 @@ html.dark-mode .tab-link.active {
 }
 html.dark-mode .video-caption a {
     color: #5db0ff;
+}
+.sc-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
