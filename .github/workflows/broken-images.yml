@@ -1,6 +1,6 @@
 name: Broken Images Check
 
-# Runs weekly (Wednesdays 07:23 UTC) and can be started by hand from the
+# Runs weekly (Mondays 08:00 IST = 02:30 UTC) and can be started by hand from the
 # Actions tab. Reads the Google Drive image IDs in the content files and asks
 # Google whether each one loads for an ordinary visitor (the usual failure is
 # a Drive file that is not shared "Anyone with the link can view"). Keeps one
@@ -8,7 +8,7 @@ name: Broken Images Check
 # deploy and never changes the site. See check_drive_images.py.
 on:
   schedule:
-    - cron: "23 7 * * 3"
+    - cron: "30 2 * * 1"
   workflow_dispatch:
     inputs:
       # Accepted so a Pages CMS button could start this too; blank is fine.
@@ -36,3 +36,18 @@ jobs:
           python3 check_drive_images.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Emails the result to the tech team. Skipped quietly unless the SMTP
+      # secrets exist (see send_report_email.py); never fails the check.
+      - name: Email the report
+        if: always()
+        continue-on-error: true
+        run: |
+          pip install --quiet requests
+          python3 send_report_email.py "Broken Images" "Broken images check"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}

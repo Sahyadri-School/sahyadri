@@ -25,6 +25,7 @@ Other documents: `README.md` (technical), `HANDOVER.md` (where everything lives,
 - **Weekly:** `check_drive_images.py` (workflow `broken-images.yml`) keeps a "Broken Images" issue listing Drive image IDs that do not load for a signed-out visitor (usually a file not shared "Anyone with the link can view"); `--dry-run` prints the report without touching GitHub.
 - **Every push** (advisory, never blocks): `check_content_metadata.rb` warns about malformed or repeated Drive IDs, two files in one collection that build to the same URL (e.g. two posts named `football-camp` overwrite each other), and article images with no `image_alt`.
 - **Weekly:** `check_stale_content.py` (workflow `stale-content.yml`) keeps a "Stale Content" issue listing sections with no recent entry; limits are in the script, `--dry-run` prints the report without touching GitHub.
+- **Schedule and email:** all three weekly checks run Mondays 08:00 IST (cron `30 2 * * 1`, UTC; runs can start late). Each ends with `send_report_email.py`, which emails the issue text to `techteam@sahyadrischool.org` through SMTP secrets (`SMTP_HOST`, `SMTP_USERNAME`, `SMTP_PASSWORD`, optional `SMTP_PORT`) that only the owner can add in GitHub settings; without them it does nothing. Never put those values in the repo.
 - **Before a pull request:** build locally; open the changed pages in light and dark mode (the dark-mode switch toggles a `dark-mode` class on `<html>`) and at phone width; for layout problems read real measurements in a headless Chromium.
 
 ## Map of the repository

@@ -1,6 +1,6 @@
 name: External Link Check
 
-# Runs weekly (Mondays 06:00 UTC), plus can be triggered manually from
+# Runs weekly (Mondays 08:00 IST = 02:30 UTC), plus can be triggered manually from
 # the Actions tab (workflow_dispatch) for testing, or from the "Run link
 # check now" button on the Pages CMS Actions page (see `actions:` in
 # .pages.yml). Deliberately separate
@@ -12,7 +12,7 @@ name: External Link Check
 # unless something is actually broken.
 on:
   schedule:
-    - cron: "0 6 * * 1"
+    - cron: "30 2 * * 1"
   workflow_dispatch:
     inputs:
       # Pages CMS always sends its context here as JSON when its button starts
@@ -99,3 +99,18 @@ jobs:
           exit $status
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Emails the result to the tech team. Skipped quietly unless the SMTP
+      # secrets exist (see send_report_email.py); never fails the check.
+      - name: Email the report
+        if: always()
+        continue-on-error: true
+        run: |
+          pip install --quiet requests
+          python3 send_report_email.py "External Link Check" "External link check"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}

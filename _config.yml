@@ -276,6 +276,7 @@ exclude:
   - generate_cms_log.py
   - generate_commit_status.py
   - report_external_links.py
+  - send_report_email.py
   - commit-status.md
   - Gemfile
   - Gemfile.lock
