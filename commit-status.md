@@ -4,18 +4,21 @@ This page is generated automatically. Typing here does not save anything -- it i
 
 Shows whether each change in the last 30 days actually built and went live on the site -- not just what was saved through the CMS (see CMS Activity Log for that), but every change, from any source. Refreshes once a day at midnight (IST), and any time someone clicks "Update commit status" on the Actions page.
 
-Last updated: 2026-12-13 18:05 IST
+Last updated: 2026-12-14 13:36 IST
 
 ------------------------------------------------------------
 
-1 of the last 15 shown below did NOT go live cleanly -- see below.
+All 16 shown below built and went live with no problems (a few may show as "stopped early", which is routine, not a problem -- see below).
 
 ------------------------------------------------------------
 
 Sunday, 13 December 2026
 ------------------------
+  18:08  Claude: Record the moderator risk and unproven items in the saved list
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49110535096
   18:04  Claude: Add CMS buttons for stale-content and broken-image checks; use one checkout version
-          Build OK, but deploy still running -- this change may not be live yet.
+          Build OK, deployed -- this change is live.
           Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49110154741
   17:28  Claude: Tidy page addresses, improve link previews, comment accessibility, yearly checklist
           Build OK, deployed -- this change is live.
@@ -62,4 +65,4 @@ Sunday, 13 December 2026
 
 ------------------------------------------------------------
 
-15 build(s) shown.
+16 build(s) shown.
