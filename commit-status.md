@@ -4,13 +4,37 @@ This page is generated automatically. Typing here does not save anything -- it i
 
 Shows whether each change in the last 30 days actually built and went live on the site -- not just what was saved through the CMS (see CMS Activity Log for that), but every change, from any source. Refreshes once a day at midnight (IST), and any time someone clicks "Update commit status" on the Actions page.
 
-Last updated: 2026-12-16 14:15 IST
+Last updated: 2026-12-17 05:57 IST
 
 ------------------------------------------------------------
 
-All 16 shown below built and went live with no problems (a few may show as "stopped early", which is routine, not a problem -- see below).
+All 23 shown below built and went live with no problems (a few may show as "stopped early", which is routine, not a problem -- see below).
 
 ------------------------------------------------------------
+
+Wednesday, 16 December 2026
+---------------------------
+  16:43  sahyadri-techteam: Add videos entry via Pages CMS: _videos/2026-11-27-kfi-annual-gathering-2026-music-concerts-part-3.md
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49783295635
+  16:42  sahyadri-techteam: Add videos entry via Pages CMS: _videos/2026-11-27-kfi-annual-gathering-2026-music-concerts-part-2.md
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49783104345
+  16:41  sahyadri-techteam: Add videos entry via Pages CMS: _videos/2026-11-27-kfi-annual-gathering-2026-music-concerts-part-1.md
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49782887992
+  16:39  sahyadri-techteam: Add videos entry via Pages CMS: _videos/2026-11-25-day-4-talk-by-dr-shailesh-shirali-kfi-annual-gathering-2026-talks.md
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49782588126
+  16:38  sahyadri-techteam: Add videos entry via Pages CMS: _videos/2026-11-25-day-3-talk-by-shri-g-gautama-kfi-annual-gathering-2026-talks.md
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49782355426
+  16:36  sahyadri-techteam: Add videos entry via Pages CMS: _videos/2026-11-25-day-2-talk-by-dr-radhika-herzberger-online-kfi-annual-gathering-2026-talks.md
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49782043233
+  16:32  sahyadri-techteam: Add videos entry via Pages CMS: _videos/2026-11-25-day-1-talk-by-dr-shashidhar-jagadeesan-kfi-annual-gathering-2026-talks.md
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/49781382566
 
 Sunday, 13 December 2026
 ------------------------
@@ -65,4 +89,4 @@ Sunday, 13 December 2026
 
 ------------------------------------------------------------
 
-16 build(s) shown.
+23 build(s) shown.
