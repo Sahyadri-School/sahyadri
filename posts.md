@@ -2,10 +2,7 @@
 # FILE: posts.md
 # PURPOSE: Newsletter listing page. Custom tabbed-by-year template (inline <style> block)
 # with TOC sidebar. Pulls from _posts collection, grouped by 'category' front matter.
-# The "notify me about new issues" signup form is intentionally disabled:
-# _includes/newsletter-signup.html is retained for possible future reuse, but
-# there is no include call on this page until the subscription workflow is
-# properly implemented and tested. See CLAUDE.md, "Newsletter signup (EmailJS)."
+# There is no email signup form on this page (it was removed in December 2026).
 # Jekyll Front Matter Configuration
 layout: page
 title: "Newsletter"

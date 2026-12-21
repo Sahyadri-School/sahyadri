@@ -72,6 +72,28 @@ Notes:
 | A "Broken Images" issue appears | A picture shows as an empty box on the site. Open the file in Google Drive, Share, General access: "Anyone with the link" (Viewer); no redeploy needed. If the file was deleted, put the new file's ID in the entry in the CMS |
 | A "Stale Content" issue appears | A section has had no new entry for a while; add content in the CMS, or close the issue if the gap is expected |
 
+### If you are locked out of an account
+
+Most lock-outs are a lost phone, a forgotten password or a person who left. **Do not make a new account to get round it:** the site is tied to specific accounts (the GitHub organization, the Firebase project, the moderator mailbox), and a new one would not have access.
+
+Work through this in order and stop at the first step that works.
+
+1. **Ask the other admin.** Section 3 says every service needs at least two admins. Anyone who is still signed in can add you back: GitHub organization admins at `github.com/orgs/Sahyadri-School/people`, repository admins under the repository's Settings → Collaborators, Firebase and EmailJS admins from their own settings pages. This fixes most cases within minutes.
+2. **Use the recovery codes.** GitHub gave whoever turned on two-factor sign-in a set of recovery codes. They are kept in the private checklist (not in this repository, which is public). Enter one on the GitHub sign-in page where it asks for the authentication code. Each code works once.
+3. **Use the account's own recovery page.**
+   - **GitHub:** on the sign-in page choose "Forgot password?"; for a lost phone choose "Having problems with 2FA?" and follow it. GitHub may ask for a recovery code or a saved SSH key, and some cases wait several days for a manual check, so start early.
+   - **Google accounts** (Firebase, Drive, the moderator mailbox, Analytics): `accounts.google.com/signin/recovery`. A school Google Workspace account can also be reset by the school's Google administrator, which is usually the fastest route.
+   - **EmailJS and Pages CMS:** EmailJS has its own "forgot password" link. Pages CMS has no password of its own; it signs in with GitHub, so a Pages CMS problem is a GitHub problem.
+4. **Ask the school's administrators.** The domain and DNS administrator can fix anything about the web address. The Google Workspace administrator can reset school Google accounts. Neither needs access to this repository.
+5. **GitHub Support, as a last resort.** If every admin is locked out of the GitHub organization, contact GitHub Support (`support.github.com`) from an email address on the school's domain and explain that it is the school's organization.
+
+While locked out, **the live site keeps working**: it is already built and hosted, and visitors notice nothing. Only edits, builds and comment moderation stop. The one deadline is the domain: if its renewal date passes during a lock-out, the site goes down, so check the renewal date in the private checklist first.
+
+**After you are back in:**
+- Turn on two-factor sign-in if it was off, download **new recovery codes**, and put them in the private checklist.
+- Confirm there are still two admins on each service (section 3). If there is only one, add a second before doing anything else.
+- Remove anyone who no longer needs access.
+
 If you are stuck, do not guess-edit files. Ask the person who manages the repository.
 
 ## 6. Each school year (do this in June)

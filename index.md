@@ -2,8 +2,6 @@
 # FILE: index.md
 # PURPOSE: Homepage. Uses 'page' layout — a welcome paragraph plus a
 # one-line set of links into the site's main sections, rather than a feed.
-# The "notify me" newsletter signup form lives on posts.md (the Newsletter
-# page) instead, not here.
 # NOTE: this page used to mention an unused _layouts/home.html (a
 # generic post-feed/pagination template from the original theme, whose
 # field names never matched how content is actually authored here, and
