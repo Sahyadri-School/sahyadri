@@ -76,5 +76,6 @@ The widget is `_includes/firebase-comments.html`; moderation is `approve.html`, 
   - The Monday 08:00 IST runs of the three weekly checks (first on 14 December 2026) and the `cc @sahyadri-techteam` email reaching the techteam inbox for a changed report (a manual comment on the Stale Content issue did arrive; a real report has not yet).
   - The two new CMS buttons (stale content, broken images) on the Pages CMS Actions page.
   - The yearly checklist workflow on 1 June 2027.
-  - The comment box with a signed-in account (labels, pressed state, spoken confirmation), and whether the four renamed posts (`freshers-eve-2025`, `friendships-day`, `editors-note`, `new-years-eve`) still show their old comments.
+  - Whether the four renamed posts (`freshers-eve-2025`, `friendships-day`, `editors-note`, `new-years-eve`) still show their old comments (open one of them and look).
+  - Proven in December 2026 by the owner: a real signed-in comment posts, the moderation email arrives (EmailJS template "Pending Comment", with the "Review comment" button pointing at `approve_link`), and approving it works.
 - The maintenance bypass key in `_config.yml` is blank (disabled). If someone sets one, it is public; it only lets someone preview the site during maintenance.
