@@ -4,9 +4,17 @@ This page is generated automatically. Typing here does not save anything -- it i
 
 Shows every change saved through the CMS in the last 30 days, newest first. Refreshes every night, and any time someone clicks "Update CMS activity log" on the Actions page.
 
-Last updated: 2026-12-20 14:25 IST
+Last updated: 2026-12-21 15:28 IST
 
 ------------------------------------------------------------
+
+Monday, 21 December 2026
+------------------------
+  11:27  sahyadri-techteam deleted a video: musical morning
+  10:40  sahyadri-techteam deleted a video: day 4 talk by dr shailesh shirali kfi annual gathering 2026 talks
+  10:40  sahyadri-techteam deleted a video: day 3 talk by shri g gautama kfi annual gathering 2026 talks
+  10:39  sahyadri-techteam deleted a video: day 2 talk by dr radhika herzberger online kfi annual gathering 2026 talks
+  10:39  sahyadri-techteam deleted a video: day 1 talk by dr shashidhar jagadeesan kfi annual gathering 2026 talks
 
 Wednesday, 16 December 2026
 ---------------------------
@@ -20,4 +28,4 @@ Wednesday, 16 December 2026
 
 ------------------------------------------------------------
 
-7 change(s) shown.
+12 change(s) shown.
