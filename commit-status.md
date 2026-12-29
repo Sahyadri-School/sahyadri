@@ -4,13 +4,37 @@ This page is generated automatically. Typing here does not save anything -- it i
 
 Shows whether each change in the last 30 days actually built and went live on the site -- not just what was saved through the CMS (see CMS Activity Log for that), but every change, from any source. Refreshes once a day at midnight (IST), and any time someone clicks "Update commit status" on the Actions page.
 
-Last updated: 2026-12-29 07:31 IST
+Last updated: 2026-12-30 05:20 IST
 
 ------------------------------------------------------------
 
-All 35 shown below built and went live with no problems (a few may show as "stopped early", which is routine, not a problem -- see below).
+All 42 shown below built and went live with no problems (a few may show as "stopped early", which is routine, not a problem -- see below).
 
 ------------------------------------------------------------
+
+Tuesday, 29 December 2026
+-------------------------
+  15:51  sahyadri-techteam: Update photos entry via Pages CMS: _photos/2026-08-31-class-8-excursion.md
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/52499930911
+  15:48  Claude: Photos: build the shown date from the date fields (no hand-typed date text)
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/52499559471
+  15:46  sahyadri-techteam: Update videos entry via Pages CMS: _videos/2026-12-24-sahyadri-school-kfi-christmas-carols.md
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/52499092858
+  15:33  sahyadri-techteam: Update videos entry via Pages CMS: _videos/2026-12-29-sahyadri-school-kfi-morning-music-assembly.md
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/52497032094
+  15:33  sahyadri-techteam: Update videos entry via Pages CMS: _videos/2026-12-24-sahyadri-school-kfi-christmas-carols.md
+          Build was stopped early because a newer change was saved right after it; that newer change has its own, separate result below.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/52496979882
+  14:57  sahyadri-techteam: Add videos entry via Pages CMS: _videos/2026-12-24-sahyadri-school-kfi-christmas-carols.md
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/52491165143
+  14:55  sahyadri-techteam: Add videos entry via Pages CMS: _videos/2026-12-29-sahyadri-school-kfi-morning-music-assembly.md
+          Build OK, deployed -- this change is live.
+          Details: https://github.com/Sahyadri-School/sahyadri/actions/runs/52490809813
 
 Thursday, 24 December 2026
 --------------------------
@@ -137,4 +161,4 @@ Sunday, 13 December 2026
 
 ------------------------------------------------------------
 
-35 build(s) shown.
+42 build(s) shown.
