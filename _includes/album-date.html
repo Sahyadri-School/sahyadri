@@ -1,0 +1,36 @@
+{%- comment -%}
+  FILE: _includes/album-date.html
+  PURPOSE: Builds the date text shown under a photo album title from the entry's
+  own dates, so editors type each date once (in the CMS date pickers) and never
+  write the display text by hand.
+  Use: include album-date.html first_day=album.date last_day=album.end_date
+  Output examples (the first day is required, the last day is optional):
+    one day                  24th December 2026
+    same month               4th – 14th August 2025
+    different months         31st August – 1st September 2026
+    different years          30th December 2026 – 2nd January 2027
+  The photos page reads the month and the first four-digit year out of this
+  text to choose the school-year tab, so the first month and year must stay
+  first in the text (the different-years form repeats the year for that reason).
+{%- endcomment -%}
+{%- assign a_first_num = include.first_day | date: "%Y%m%d" | plus: 0 -%}
+{%- assign a_first_day = include.first_day | date: "%-d" | plus: 0 -%}
+{%- assign a_first_month = include.first_day | date: "%B" -%}
+{%- assign a_first_year = include.first_day | date: "%Y" -%}
+{%- capture a_first_ord -%}{%- include ordinal.html n=a_first_day -%}{%- endcapture -%}
+{%- assign a_is_range = false -%}
+{%- if include.last_day -%}
+  {%- assign a_last_num = include.last_day | date: "%Y%m%d" | plus: 0 -%}
+  {%- if a_last_num > a_first_num -%}{%- assign a_is_range = true -%}{%- endif -%}
+{%- endif -%}
+{%- if a_is_range -%}
+  {%- assign a_last_day = include.last_day | date: "%-d" | plus: 0 -%}
+  {%- assign a_last_month = include.last_day | date: "%B" -%}
+  {%- assign a_last_year = include.last_day | date: "%Y" -%}
+  {%- capture a_last_ord -%}{%- include ordinal.html n=a_last_day -%}{%- endcapture -%}
+  {%- if a_first_year != a_last_year -%}{{ a_first_ord }} {{ a_first_month }} {{ a_first_year }} – {{ a_last_ord }} {{ a_last_month }} {{ a_last_year }}
+  {%- elsif a_first_month != a_last_month -%}{{ a_first_ord }} {{ a_first_month }} – {{ a_last_ord }} {{ a_last_month }} {{ a_last_year }}
+  {%- else -%}{{ a_first_ord }} – {{ a_last_ord }} {{ a_last_month }} {{ a_last_year }}{%- endif -%}
+{%- else -%}
+  {{- a_first_ord }} {{ a_first_month }} {{ a_first_year -}}
+{%- endif -%}

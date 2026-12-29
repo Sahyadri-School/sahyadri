@@ -1,0 +1,11 @@
+{%- comment -%}
+  Prints a day number with its English ending: 1st, 2nd, 3rd, 4th ... 11th, 12th, 13th, 21st.
+  Use: include ordinal.html n=24   (n is a whole number). Used by album-date.html.
+{%- endcomment -%}
+{%- assign o_100 = include.n | modulo: 100 -%}
+{%- assign o_10 = include.n | modulo: 10 -%}
+{%- if o_100 >= 11 and o_100 <= 13 -%}{{ include.n }}th
+{%- elsif o_10 == 1 -%}{{ include.n }}st
+{%- elsif o_10 == 2 -%}{{ include.n }}nd
+{%- elsif o_10 == 3 -%}{{ include.n }}rd
+{%- else -%}{{ include.n }}th{%- endif -%}

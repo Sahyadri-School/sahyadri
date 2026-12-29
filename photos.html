@@ -2,7 +2,9 @@
 # FILE: photos.html
 # PURPOSE: Photo gallery page — year/album selector with lightbox-style image grid.
 # Entries come from the _photos/ collection (one file per album, front
-# matter: title/drive_id/album_link/date/date_display; output: false in
+# matter: title/drive_id/album_link/date, plus optional end_date for a
+# multi-day event (the text under each title is built from those dates by
+# _includes/album-date.html; there is no hand-typed display text); output: false in
 # _config.yml so no individual page gets generated per entry), looped
 # and sorted newest-first here via Liquid, rather than being hardcoded
 # as individual <figure> blocks. One file per entry (rather than a
@@ -69,7 +71,7 @@ share-description: "Photo albums from life at Sahyadri School: assemblies, festi
             <a href="{{ album.album_link }}" target="_blank">
                 <img src="" alt="{{ album.title | escape }}" {% if forloop.index0 > 0 %}loading="lazy"{% endif %}>
             </a>
-            <figcaption>{{ album.title }}, {{ album.date_display }}</figcaption>
+            <figcaption>{{ album.title }}, {% include album-date.html first_day=album.date last_day=album.end_date %}</figcaption>
         </figure>
         {%- endfor -%}
         

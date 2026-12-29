@@ -73,7 +73,7 @@ If a photo doesn't show up on the live site after publishing, the most common re
 Click **Videos** or **Photos** in the sidebar → **Add entry**, same as above.
 
 - **Videos**: needs a title, the YouTube video ID (the part after `v=` in the video's URL), and a date. The caption date is generated automatically — you don't need to type it out.
-- **Photos**: needs a title, the thumbnail's Google Drive file ID (same process as any other image field — see "Adding images" above), the actual Google Photos album link, a date (used only for sorting), and the exact date text to display. For an event spanning several days, write that last one as a range yourself, e.g. "31st August – 1st September 2026" — this is the one field the form won't generate for you.
+- **Photos**: needs a title, the thumbnail's Google Drive file ID (same process as any other image field — see "Adding images" above), the actual Google Photos album link, a date (shown under the album title and used for sorting). For an event over several days, also fill in the optional **End date**; the site then shows a range such as "31st August – 1st September 2026". You no longer type the date text yourself.
 
 ## Adding a Krishnamurti / Weekly Excerpt
 

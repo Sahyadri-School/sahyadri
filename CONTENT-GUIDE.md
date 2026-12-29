@@ -93,14 +93,13 @@ title: "Event Name"
 drive_id: "FILE_ID_HERE"
 album_link: "GOOGLE_PHOTOS_LINK"
 date: 2026-08-31
-date_display: "31st August 2026"
 ---
 ```
 
 - `drive_id` is the Google Drive file ID of the thumbnail (share settings as above).
 - `album_link` is the actual Google Photos album link (shared separately, viewable by anyone with the link) — this is what visitors land on when they click.
-- `date` is only used to sort albums newest-first — it's never shown on the site.
-- `date_display` is the exact text shown under the title. For a multi-day event, write it as a range: `"31st August – 1st September 2026"`.
+- `date` is the day of the event (the first day, for a longer event). The site shows it under the title for you, for example "31st August 2026", and uses it to sort albums newest-first and to pick the school-year tab. There is no separate text to type.
+- `end_date` is optional. Add it only for an event over several days (`end_date: 2026-09-01`); the site then shows a range such as "31st August – 1st September 2026".
 - The filename doesn't need to be exact — `photos.html` sorts every entry by `date` automatically at build time regardless of file naming.
 
 ---

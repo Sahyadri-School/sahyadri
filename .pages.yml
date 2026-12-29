@@ -380,14 +380,15 @@ content:
         required: true
         description: "The actual album URL visitors land on when they click the thumbnail, e.g. \"https://photos.app.goo.gl/R1iVwfWivNoQ9E268\"."
       - name: date
+        label: Date (or first day)
         type: date
         required: true
-        description: "The album's start date, e.g. 2026-09-27. Only used to sort albums newest-first -- not shown on the site."
-      - name: date_display
-        label: Date shown on the site
-        type: string
-        required: true
-        description: "The exact text shown under the album title, e.g. \"15th August 2026\" or, for a multi-day event, \"31st August – 1st September 2026\"."
+        description: "The day of the event. For an event over several days, the first day. This is the date shown under the album title (for example \"24th December 2026\") and it also sorts albums newest-first."
+      - name: end_date
+        label: End date (only for events over several days)
+        type: date
+        required: false
+        description: "Leave empty for a one-day event. For a longer event, the last day: the site then shows a range such as \"31st August – 1st September 2026\"."
 
   - name: kfi
     label: Krishnamurti / Weekly Excerpts
