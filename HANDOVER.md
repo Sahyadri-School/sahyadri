@@ -42,7 +42,7 @@ A section with no named owner goes stale: the weekly "Stale Content" issue only 
 | Profiles | One page per student or staff member | not checked | `techteam@sahyadrischool.org` and `archives@sahyadrischool.org` (shared mailboxes) |
 | Photos | Photo albums, linking to Google Photos | 90 days | `techteam@sahyadrischool.org` and `archives@sahyadrischool.org` (shared mailboxes) |
 | Videos | YouTube videos | 90 days | `techteam@sahyadrischool.org` and `archives@sahyadrischool.org` (shared mailboxes) |
-| Krishnamurti / Weekly Excerpts | Weekly excerpts from the Krishnamurti Foundation | 120 days | `sekhar@sahyadrischool.org` |
+| Krishnamurti / Weekly Excerpts | Weekly excerpts from the Krishnamurti Foundation | 120 days | Krishnamurti page editor (a named staff member; the name is in the private checklist) |
 | Site status and Announcement | The maintenance switch and the banner: the owners' switches, used only on purpose | not checked | `techteam@sahyadrischool.org` and `archives@sahyadrischool.org` (shared mailboxes) |
 | Moderator mailbox (comments) | Approves or rejects reader comments | n/a | `techteam@sahyadrischool.org` and `archives@sahyadrischool.org` (shared mailboxes) |
 
