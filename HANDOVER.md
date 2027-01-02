@@ -2,7 +2,7 @@
 
 For the next group of students and staff who look after this site. It explains **where everything lives, what runs by itself, what to do when something breaks, and what to do each school year.** It deliberately contains no passwords or private details (this repository is public). Fill in the private checklist (who owns each account, backup owners, renewal dates) separately and keep it somewhere only the team can see, such as a school shared drive.
 
-Written 8 October 2026. If something here no longer matches reality, fix this file.
+First written 8 October 2026; last reviewed 2 January 2027. If something here no longer matches reality, fix this file and change the date.
 
 Related guides: [`CMS-GUIDE.md`](CMS-GUIDE.md) (adding content, step by step), [`CONTENT-GUIDE.md`](CONTENT-GUIDE.md) (what each field means), [`README.md`](README.md) (technical detail).
 
@@ -31,6 +31,22 @@ The CMS only covers *content*. Changes to how the site looks or works (CSS, HTML
 | Google Analytics 4 | Visitor statistics | The measurement ID is typed into `_includes/analytics.html`. The repo does not say who owns the property: find out and record it | Whoever owns the property |
 | Third-party libraries | Bootstrap, jQuery, Popper, Font Awesome and Google Fonts load from other websites; there is nothing to configure, but if one of them disappears the styling can break | `_includes/head.html`, `_includes/footer-scripts.html` | n/a |
 
+### Who looks after each section
+
+A section with no named owner goes stale: the weekly "Stale Content" issue only reminds, and someone has to act on it. Write a **role or a name** in the last column and update it every June (section 6). This repository is public, so prefer roles such as "Class 11 newsletter editor" to full names of students; put personal names in the private checklist.
+
+| Section (CMS name) | What it is | The check flags it after | Owner |
+|---|---|---|---|
+| Newsletter Posts | Issues of the school newsletter (`/posts/`) | 75 days with no new entry | _to be filled in_ |
+| Activities | Pages about school activities and clubs | 120 days | _to be filled in_ |
+| Profiles | One page per student or staff member | not checked | _to be filled in_ |
+| Photos | Photo albums, linking to Google Photos | 90 days | _to be filled in_ |
+| Videos | YouTube videos | 90 days | _to be filled in_ |
+| Krishnamurti / Weekly Excerpts | Weekly excerpts from the Krishnamurti Foundation | 120 days | _to be filled in_ |
+| Site status and Announcement | The maintenance switch and the banner: the owners' switches, used only on purpose | not checked | _to be filled in_ |
+| Moderator mailbox (comments) | Approves or rejects reader comments | n/a | _to be filled in_ |
+
+
 ## 3. Accounts and safety rules
 
 - Have **at least two people with admin access** to GitHub, Firebase, the domain/DNS and the moderator mailbox. One person leaving must never lock the school out.
@@ -54,6 +70,7 @@ The CMS only covers *content*. Changes to how the site looks or works (CSS, HTML
 
 Notes:
 - The two daily pages can also be refreshed by hand with the buttons on the CMS **Actions** page, which is also where the link check, the stale-content check and the broken-images check can be started (use the last one after fixing a Drive sharing setting).
+- **Who gets told.** Each weekly check ends its issue and comments with `cc @sahyadri-techteam`, so GitHub emails that account (`techteam@sahyadrischool.org`). It emails only when a check opens, changes or closes its issue, not every Monday, so silence means nothing has changed. To let more people see the reports: the simplest way is a forwarding rule in the techteam mailbox; or share that mailbox with them; or give a person write access to the repository and have them choose **Watch → Custom → Issues** on the repository page. The mention is the only route: the reports cannot be sent to an email address directly.
 - GitHub often starts scheduled jobs **hours late**. That is normal; the page itself shows when it was really updated.
 - A link-check report is **not always a real problem.** Other websites sometimes refuse automated visits. Open the link in your browser first; if it works, close the issue and move on.
 
@@ -98,10 +115,11 @@ If you are stuck, do not guess-edit files. Ask the person who manages the reposi
 
 ## 6. Each school year (do this in June)
 
-- [ ] **Krishnamurti / Weekly Excerpts page:** no manual tab edit needed any more — its tab appears automatically from the new entry's own `year` field, the same way Newsletter, Activities, Videos and Photos build their tabs from dates. Just check the new year's first entry appears and set `year` correctly on it.
+- [ ] **Year tabs (Newsletter, Activities, Videos, Photos, Krishnamurti):** nothing to edit. Each page builds its tabs from the dates of its entries (a school year runs June to May), so the new year's tab appears with its first entry. Just add that first entry and check the tab shows up. On the Krishnamurti page the `year` field is not needed; the one exception is older material that belongs to no single school year, which is given `year: "archive"` and sits in a tab at the end.
 - [ ] **Profiles:** each profile carries an `academic-year` and a class label of the exact form `Student (Class N)`. Decide how the new year's profiles will be handled (see "Adding a Profile" in `CMS-GUIDE.md`) so the Profiles page groups people correctly.
 - [ ] **Access review:** remove people who have left; add the new committee; confirm two admins everywhere (section 3).
 - [ ] **Renewal dates:** check the domain and any paid plan in the private checklist.
+- [ ] **Section owners:** update the "Who looks after each section" table in section 2 for the new year.
 - [ ] **Update the private checklist** and this file, then hand the new committee this guide plus the two guides listed at the top.
 
 ## 7. Changing how the site looks or works
