@@ -33,18 +33,18 @@ The CMS only covers *content*. Changes to how the site looks or works (CSS, HTML
 
 ### Who looks after each section
 
-A section with no named owner goes stale: the weekly "Stale Content" issue only reminds, and someone has to act on it. Write a **role or a name** in the last column and update it every June (section 6). This repository is public, so prefer roles such as "Class 11 newsletter editor" to full names of students; put personal names in the private checklist.
+A section with no named owner goes stale: the weekly "Stale Content" issue only reminds, and someone has to act on it. The last column names who to contact: a shared school mailbox where one exists, a person otherwise. Update it every June (section 6). This repository is public, so avoid students' names and personal addresses here; put those in the private checklist.
 
 | Section (CMS name) | What it is | The check flags it after | Owner |
 |---|---|---|---|
-| Newsletter Posts | Issues of the school newsletter (`/posts/`) | 75 days with no new entry | _to be filled in_ |
-| Activities | Pages about school activities and clubs | 120 days | _to be filled in_ |
-| Profiles | One page per student or staff member | not checked | _to be filled in_ |
-| Photos | Photo albums, linking to Google Photos | 90 days | _to be filled in_ |
-| Videos | YouTube videos | 90 days | _to be filled in_ |
-| Krishnamurti / Weekly Excerpts | Weekly excerpts from the Krishnamurti Foundation | 120 days | _to be filled in_ |
-| Site status and Announcement | The maintenance switch and the banner: the owners' switches, used only on purpose | not checked | _to be filled in_ |
-| Moderator mailbox (comments) | Approves or rejects reader comments | n/a | _to be filled in_ |
+| Newsletter Posts | Issues of the school newsletter (`/posts/`) | 75 days with no new entry | `techteam@sahyadrischool.org` and `archives@sahyadrischool.org` (shared mailboxes) |
+| Activities | Pages about school activities and clubs | 120 days | `techteam@sahyadrischool.org` and `archives@sahyadrischool.org` (shared mailboxes) |
+| Profiles | One page per student or staff member | not checked | `techteam@sahyadrischool.org` and `archives@sahyadrischool.org` (shared mailboxes) |
+| Photos | Photo albums, linking to Google Photos | 90 days | `techteam@sahyadrischool.org` and `archives@sahyadrischool.org` (shared mailboxes) |
+| Videos | YouTube videos | 90 days | `techteam@sahyadrischool.org` and `archives@sahyadrischool.org` (shared mailboxes) |
+| Krishnamurti / Weekly Excerpts | Weekly excerpts from the Krishnamurti Foundation | 120 days | `sekhar@sahyadrischool.org` |
+| Site status and Announcement | The maintenance switch and the banner: the owners' switches, used only on purpose | not checked | `techteam@sahyadrischool.org` and `archives@sahyadrischool.org` (shared mailboxes) |
+| Moderator mailbox (comments) | Approves or rejects reader comments | n/a | `techteam@sahyadrischool.org` and `archives@sahyadrischool.org` (shared mailboxes) |
 
 
 ## 3. Accounts and safety rules
